@@ -1,3 +1,12 @@
+////////////////////////////////////////////////////////////
+//
+// File Name   : swap.cpp
+// Description : swapping numbers
+// Author      : Swaraj Bharat Khopade
+// Date        : 13/12/2026
+//
+////////////////////////////////////////////////////////////
+
 #include<iostream>
 using namespace std;
 //swaping by call by reference(pointers)
