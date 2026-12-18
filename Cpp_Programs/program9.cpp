@@ -28,7 +28,7 @@ int main()
 
     iret =difference(ivalue1 , ivalue2);
 
-    cout<<"Difference is "<< iret << endl;
+    cout<<"The Difference is "<< iret << endl;
 
     return EXIT_SUCCESS;
 }
